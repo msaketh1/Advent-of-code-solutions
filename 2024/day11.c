@@ -1,3 +1,12 @@
+/*
+ * Advent of Code 2024, day 11: Plutonian Pebbles
+ * https://adventofcode.com/2024/day/11
+ *
+ * Parts 1 and 2.
+ * Keeps only distinct stones, each with a count, so 75 steps are as easy as 25.
+ *
+ * Usage: ./day11 input steps
+ */
 #include <limits.h>
 #include <complex.h>
 #include <memory.h>
@@ -76,18 +85,19 @@ int main(int argv, char** argc) {
 	unsigned long long* q= (unsigned long long*) malloc(datal*sizeof(unsigned long long));
 	unsigned long long tmp[]={ULLONG_MAX,ULLONG_MAX};
 //	unsigned long long init=atoll(argc[1]);
-	unsigned long long M=8;
+	unsigned long long M=0;
 //	p[0]=init;
-	p[0]=8435; p[1]=234; p[2]= 928434; p[3]=14; p[4]=0; p[5]=7; p[6]=92446; p[7]=8992692;
-//	p[0]=125; p[1]=17; p[2]= 928434; p[3]=14; p[4]=0; p[5]=7; p[6]=92446; p[7]=8992692;
+	FILE* f=fopen(argc[1],"r");
+	while(fscanf(f,"%llu",&p[M])==1) ++M;
+	fclose(f);
 	transfer(p,q,M);
 //	p[1]=17;
 //	q[1]=17;
-	w[0]=1;w[1]=1;w[2]=1;w[3]=1;w[4]=1;w[5]=1;w[6]=1;w[7]=1;
+	for(unsigned long long i=0;i<M;++i) w[i]=1;
 	transfer(w,bw,M);
 //	w[1]=1;
 //	w[1]=1;
-	int steps=atoi(argc[1]);
+	int steps=atoi(argc[2]);
 	int count=0;
 	while(count<steps) {
 		int nM=M;
@@ -140,11 +150,3 @@ int main(int argv, char** argc) {
 
     	printf("%llu\n", ULLONG_MAX);
 }
-
-
-
-
-
-
-
-
