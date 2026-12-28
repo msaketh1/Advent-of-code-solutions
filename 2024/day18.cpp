@@ -6,7 +6,7 @@
  * Recursive flood fill of the grid after every fallen byte.
  * Part 1: size 71 and 1024 bytes; prints the shortest path length.
  * Part 2: use a number of bytes larger than the input has; prints the first byte
- * that blocks the exit, followed by -1. This takes a few minutes.
+ * that blocks the exit, followed by -1. This takes about a minute.
  *
  * Usage: ./day18 size input bytes
  */
