@@ -41,6 +41,9 @@ instead of going for the shortest answer.
 | 15 | [Warehouse Woes](https://adventofcode.com/2024/day/15) | 1 | [day15_part1.cpp](2024/day15_part1.cpp) | Recursive check whether a row of boxes can move. |
 | 15 | [Warehouse Woes](https://adventofcode.com/2024/day/15) | 2 | [day15_part2.cpp](2024/day15_part2.cpp) | Recursive check and move for boxes two cells wide. |
 | 16 | [Reindeer Maze](https://adventofcode.com/2024/day/16) | 1 and 2 | [day16.cpp](2024/day16.cpp) | Breadth-first search over position and direction, keeping the paths. |
+| 18 | [RAM Run](https://adventofcode.com/2024/day/18) | 1 and 2 | [day18.cpp](2024/day18.cpp) | Recursive flood fill of the grid after every fallen byte. |
+| 19 | [Linen Layout](https://adventofcode.com/2024/day/19) | 1 and 2 | [day19.cpp](2024/day19.cpp) | Strips towels from the front of each design and merges identical remainders, counting the ways to reach them. |
+| 20 | [Race Condition](https://adventofcode.com/2024/day/20) | 1 | [day20_part1.cpp](2024/day20_part1.cpp) | Removes each wall in turn and repeats a recursive flood fill of the track. |
 
 ## Build and run
 
